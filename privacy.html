@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy - NokriExtenddd</title>
+  <style>
+    * { box-sizing: border-box; }
+    html { font-size: 100%; } /* never override with a fixed px value — keeps text scalable (point 1) */
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: #F3F2EF;
+      color: #000000E6;
+      margin: 0;
+      padding: 2rem;
+      /* Room at the bottom so the fixed cookie banner never covers the
+         last card's content on short viewports. */
+      padding-bottom: 6rem;
+    }
+    .nokri-header {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      margin-bottom: 1.5rem;
+      flex-wrap: wrap;
+    }
+    .nokri-logo {
+      width: 2.5rem;
+      height: 2.5rem;
+      background: #0A66C2;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 1rem;
+      flex-shrink: 0;
+    }
+    h1 { margin: 0; font-size: 1.375rem; }
+    h2 { margin: 0 0 0.75rem 0; font-size: 1rem; }
+    .nokri-card {
+      background: #ffffff;
+      border: 1px solid #E0E0E0;
+      border-radius: 8px;
+      padding: 1.5rem;
+      margin-bottom: 1.25rem;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+      max-width: 45rem;
+      width: 100%;
+    }
+    p { font-size: 0.8125rem; line-height: 1.6; margin: 0 0 0.75rem 0; }
+    p:last-child { margin-bottom: 0; }
+    .nokri-card h3 { margin: 1.25rem 0 0.375rem 0; font-size: 0.9375rem; }
+    ul { margin: 0 0 0.75rem 1.25rem; padding: 0; font-size: 0.8125rem; line-height: 1.6; }
+    .footer-note {
+      font-size: 0.75rem;
+      color: #888;
+      max-width: 45rem;
+    }
+
+    /* ===== ACCESSIBILITY: visible focus indicators (point 1) ===== */
+    a:focus-visible, button:focus-visible {
+      outline: 3px solid #57A3F5;
+      outline-offset: 2px;
+    }
+    a:focus, button:focus {
+      outline: 2px solid #0A66C2;
+      outline-offset: 1px;
+    }
+
+    /* ===== COOKIE / DATA-USE CONSENT BANNER (point 5) =====
+       NokriExtenddd doesn't set third-party tracking cookies — it's a
+       Chrome extension using chrome.storage.local plus calls to our
+       own API. This banner is scoped honestly to what actually
+       happens: local storage of your session, and, only if you accept,
+       an anonymous local note that you've seen this notice. Declining
+       never blocks the extension's functionality. */
+    #cookie-consent-banner {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: #ffffff;
+      border-top: 1px solid #E0E0E0;
+      box-shadow: 0 -4px 12px rgba(0,0,0,0.08);
+      padding: 1rem 1.25rem;
+      z-index: 9999;
+      display: none;
+    }
+    #cookie-consent-banner.visible {
+      display: flex;
+      gap: 1rem;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    #cookie-consent-text {
+      flex: 1 1 320px;
+      font-size: 0.8125rem;
+      margin: 0;
+    }
+    #cookie-consent-actions {
+      display: flex;
+      gap: 0.625rem;
+      flex-wrap: wrap;
+    }
+    #cookie-consent-actions button {
+      padding: 0.5625rem 1.125rem;
+      border-radius: 20px;
+      font-weight: 600;
+      font-size: 0.8125rem;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    #cookie-accept-btn {
+      background: #0A66C2;
+      border: none;
+      color: #ffffff;
+    }
+    #cookie-accept-btn:hover { background: #004182; }
+    #cookie-decline-btn {
+      background: #ffffff;
+      border: 1px solid #E0E0E0;
+      color: #444;
+    }
+    #cookie-decline-btn:hover { background: #F5F5F5; }
+    #cookie-consent-status {
+      position: fixed;
+      left: 1.25rem;
+      bottom: 1rem;
+      font-size: 0.75rem;
+      color: #057642;
+      background: #ffffff;
+      border: 1px solid #E0E0E0;
+      border-radius: 6px;
+      padding: 0.5rem 0.75rem;
+      display: none;
+      z-index: 9999;
+    }
+
+    /* ===== RESPONSIVE DESIGN (point 2) ===== */
+    @media (max-width: 640px) {
+      body { padding: 1rem; padding-bottom: 7rem; }
+      .nokri-card { padding: 1rem; }
+      h1 { font-size: 1.15rem; }
+      #cookie-consent-banner.visible { flex-direction: column; align-items: stretch; }
+      #cookie-consent-actions { justify-content: flex-end; }
+      #cookie-consent-status { left: 1rem; right: 1rem; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; transition: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="nokri-header">
+    <div class="nokri-logo" aria-hidden="true">eXD</div>
+    <h1>NokriExtenddd &mdash; Privacy Policy</h1>
+  </div>
+
+  <div class="nokri-card">
+    <p><em>Last updated: 9 November 2026.</em></p>
+
+    <h3>Text you check is analysed, then discarded</h3>
+    <p>
+      When you press <strong>Check</strong> on the Check page, NokriExtenddd sends the text you pasted (or selected and
+      sent from the right-click menu), and the company and job title if you typed them, to our server so it can be
+      checked. The text is analysed in memory by the scoring model and the scam-pattern rules, and it is
+      <strong>not saved</strong>: not in our database and not in our server logs.
+    </p>
+    <p>
+      <strong>The extension never reads any website by itself.</strong> It has no code running on LinkedIn or on any
+      other site, adds nothing to the pages you visit, and sends nothing unless you press Check.
+    </p>
+    <p>
+      If a job or post mentions a website or email address, our server also asks a public domain registry how old that
+      website is, because scam sites are often only days old. <strong>Only the bare domain name is sent</strong>
+      (for example &ldquo;example.com&rdquo;), never the text and nothing about you. Link-shortening addresses are never sent.
+    </p>
+
+    <h3>What we keep about a check</h3>
+    <ul>
+      <li>The job title and company name, only if you typed them (otherwise the label &ldquo;Pasted job text&rdquo;). We never take them from the pasted text.</li>
+      <li>The score and the date.</li>
+      <li>The <em>names</em> of the warnings that were triggered (for example &ldquo;asks you to pay money&rdquo;). We never keep quotes from the text.</li>
+    </ul>
+    <p>This is your screening history on the dashboard. It is kept until you delete your account.</p>
+
+    <h3>Other information we store</h3>
+    <ul>
+      <li>Your email address and a hashed (not readable) version of your password.</li>
+      <li>Jobs you save or mark as applied, with optional deadlines, and a record of those actions.</li>
+      <li>Your job preferences (department, employment type, location, minimum salary).</li>
+      <li>An optional profile: name, city, years of experience, employment status and what you are looking for. We no longer ask for age, gender or phone number.</li>
+      <li>Messages you send through Contact Us.</li>
+      <li>
+        Reports you submit about a company: the company, what happened, your description, an optional LinkedIn link and how
+        you were contacted. Only our reviewers can read them, they are never shown to the company, and they are deleted with
+        your account. A company is only listed on Reported Companies after several different people have reported it and a
+        person has reviewed the reports.
+      </li>
+    </ul>
+
+    <h3>What stays on your device</h3>
+    <ul>
+      <li>Your login session, which expires automatically after 30 minutes.</li>
+      <li>Warnings you snoozed (which warning, for which employer, until when).</li>
+      <li>Ghost-job signals such as posting age and applicant counts. These are worked out in your browser from the text you paste and are never sent to us.</li>
+      <li>Text you select and send from the right-click menu is held in your browser's memory, never saved to disk, until the Check page opens it.</li>
+      <li>A note that you have seen the notice below, only if you accept it.</li>
+    </ul>
+
+    <h3>Who sees your data</h3>
+    <p>
+      We do not sell your data, use it for advertising, or share it with third parties, and we use no analytics or
+      tracking services. Our hosting provider stores and processes data on our behalf and only on our instructions.
+      NokriExtenddd does not use third-party tracking cookies. The only outside service our server contacts is the public domain registry described above.
+    </p>
+    <p>
+      Our Reported Companies page is only visible to logged-in NokriExtenddd users, rather than being fully public.
+      This is a deliberate choice, made for legal reasons: a company that has been flagged but not yet fully
+      verified could be harmed by public exposure if a report later turns out to be inaccurate. Restricting
+      visibility to our own user base lets us share this information responsibly while we continue to review and
+      verify each entry.
+    </p>
+
+    <h3>Your choices</h3>
+    <ul>
+      <li><strong>Delete your account</strong> and everything linked to it from the My Profile page. This also removes Contact Us messages sent with your email address.</li>
+      <li>Edit your profile and preferences at any time from the extension.</li>
+      <li>Unsnooze a warning from any result card, or remove the extension to clear everything stored on your device.</li>
+      <li>For anything else, email nokriadminuser@gmail.com or use the Contact Us page.</li>
+    </ul>
+
+    <h3>Limits</h3>
+    <p>
+      The score comes from a beta model trained on limited data plus pattern rules. It is a screening aid, not a
+      guarantee that a job is real or fake.
+    </p>
+    <p>
+      <strong>Local storage:</strong> your login session is kept in your browser&rsquo;s local extension storage.
+      The banner below covers the one additional thing we would like to remember locally: that you have seen this notice.
+    </p>
+  </div>
+
+  
+</body>
+</html>
